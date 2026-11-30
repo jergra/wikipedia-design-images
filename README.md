@@ -1,8 +1,10 @@
 November 29, 2026
 
 updated:
+
 images are now from wikipedia
-https://reddit-pics-slideshow.vercel.app
+deployed:
+https://wikipedia-design-images.vercel.app
 
 
 March 25, 2025
@@ -26,6 +28,5 @@ a python reddit scraper called praw. The python code was
 run every 5 minutes with a cron job, which works locally.
 Deploying was a problem so the project was redone with claude ai
 using next.js and snoowrap scraper.
-# reddit-pic-slideshow
-# wikipedia-design-photos
+
 # wikipedia-design-images
